@@ -1,0 +1,22 @@
+Drill report for Protoboard.kicad_pcb
+Created on 2026-12-04T00:13:56
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'Protoboard-PTH-drl.gbr' contains
+    plated through holes:
+    =============================================================
+    T1  1.000mm  0.0394"  (20 holes))
+
+    Total plated holes count 20
+
+
+Drill file 'Protoboard-NPTH-drl.gbr' contains
+    unplated through holes:
+    =============================================================
+
+    Total unplated holes count 0
