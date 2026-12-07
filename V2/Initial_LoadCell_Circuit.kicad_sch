@@ -5,34 +5,6 @@
 	(uuid "b74204d0-0ae0-406d-b883-7dada2441dcb")
 	(paper "A4")
 	(lib_symbols)
-	(junction
-		(at 101.6 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2f4b7c28-3fba-4c12-aee8-2b8364d4f4a0")
-	)
-	(junction
-		(at 101.6 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7cff8437-7e4b-454e-908b-4de4969dd6b0")
-	)
-	(junction
-		(at 101.6 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c3812199-9f7e-47a9-8ae7-c8ea7f25c1fe")
-	)
-	(wire
-		(pts
-			(xy 148.59 57.15) (xy 148.59 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0223ecaf-b52b-492c-b704-b742d84e8395")
-	)
 	(wire
 		(pts
 			(xy 147.32 63.5) (xy 161.29 63.5)
@@ -42,16 +14,6 @@
 			(type default)
 		)
 		(uuid "0724c8b1-076f-4588-ae1d-d0ac2a138541")
-	)
-	(wire
-		(pts
-			(xy 148.59 60.96) (xy 161.29 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "166fae5d-6948-4500-b929-8d97f25e8c97")
 	)
 	(wire
 		(pts
@@ -65,17 +27,27 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 72.39) (xy 157.48 72.39)
+			(xy 147.32 82.55) (xy 161.29 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "27fea4e8-5da4-4d60-b7f7-1231d022c42f")
+		(uuid "1f7935db-b669-403d-8a8b-0ab5223ffb0f")
 	)
 	(wire
 		(pts
-			(xy 101.6 101.6) (xy 101.6 99.06)
+			(xy 147.32 80.01) (xy 161.29 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49a91bc0-0ab7-44bf-ba2b-f3f3ba335edb")
+	)
+	(wire
+		(pts
+			(xy 101.6 99.06) (xy 101.6 104.14)
 		)
 		(stroke
 			(width 0)
@@ -115,7 +87,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 73.66) (xy 147.32 73.66)
+			(xy 147.32 73.66) (xy 161.29 73.66)
 		)
 		(stroke
 			(width 0)
@@ -125,7 +97,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 57.15) (xy 148.59 57.15)
+			(xy 147.32 87.63) (xy 161.29 87.63)
 		)
 		(stroke
 			(width 0)
@@ -155,23 +127,13 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 72.39) (xy 157.48 73.66)
+			(xy 147.32 85.09) (xy 161.29 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "86795d40-fdad-4442-bbea-5f05569ab964")
-	)
-	(wire
-		(pts
-			(xy 101.6 104.14) (xy 101.6 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d3d53b6-8d13-4139-938d-26a5ea631cea")
+		(uuid "7fabbb38-bbc5-4449-8fc9-57d1bc408328")
 	)
 	(wire
 		(pts
@@ -185,17 +147,37 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 71.12) (xy 157.48 69.85)
+			(xy 147.32 58.42) (xy 161.29 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b43006e8-77c2-466e-af5d-2c92b7256c61")
+		(uuid "c328dd5f-ad93-44af-a38a-44a26c595eec")
 	)
 	(wire
 		(pts
-			(xy 147.32 71.12) (xy 157.48 71.12)
+			(xy 147.32 55.88) (xy 161.29 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccdd4c22-87e2-4b74-903b-65cd182648e4")
+	)
+	(wire
+		(pts
+			(xy 147.32 53.34) (xy 161.29 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d70118f9-b3c9-41ea-a2d7-5d5035d721ec")
+	)
+	(wire
+		(pts
+			(xy 147.32 71.12) (xy 161.29 71.12)
 		)
 		(stroke
 			(width 0)
@@ -215,13 +197,13 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 69.85) (xy 161.29 69.85)
+			(xy 147.32 91.44) (xy 161.29 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f5ee08ee-f590-404d-be9f-65583c8b1e82")
+		(uuid "f35770c9-335c-443f-8645-fb3fbc4fccbf")
 	)
 	(wire
 		(pts
@@ -281,7 +263,7 @@
 				(justify left top)
 			)
 		)
-		(pin "CLK_PWM" input
+		(pin "CLK_PWM" output
 			(at 116.84 106.68 180)
 			(uuid "7f40fa78-163c-42f4-b704-d0f454df2403")
 			(effects
@@ -291,7 +273,7 @@
 				(justify left)
 			)
 		)
-		(pin "ADC_SYNC" input
+		(pin "ADC_SYNC" output
 			(at 116.84 104.14 180)
 			(uuid "a5243e95-eb3d-48ed-b4f2-819e849e7072")
 			(effects
@@ -301,7 +283,7 @@
 				(justify left)
 			)
 		)
-		(pin "ADC_CS" input
+		(pin "ADC_CS" output
 			(at 116.84 99.06 180)
 			(uuid "c6dedcc9-7ee9-4ee2-b3f1-463bdc19cb7c")
 			(effects
@@ -321,7 +303,7 @@
 				(justify left)
 			)
 		)
-		(pin "SPI_MOSI" input
+		(pin "SPI_MOSI" output
 			(at 147.32 71.12 0)
 			(uuid "a677cf38-70ad-4185-910d-636609846c79")
 			(effects
@@ -331,8 +313,8 @@
 				(justify right)
 			)
 		)
-		(pin "LCD_CS" input
-			(at 147.32 57.15 0)
+		(pin "LCD_CS" output
+			(at 147.32 87.63 0)
 			(uuid "c94fa02b-bf59-4df3-afe0-b3843dfe569e")
 			(effects
 				(font
@@ -341,7 +323,7 @@
 				(justify right)
 			)
 		)
-		(pin "LDOA_EN" input
+		(pin "LDOA_EN" output
 			(at 116.84 57.15 180)
 			(uuid "d718d1e5-e12d-4e8e-ae1e-2714817b2da1")
 			(effects
@@ -371,7 +353,7 @@
 				(justify left)
 			)
 		)
-		(pin "ADC_SCLK" input
+		(pin "ADC_SCLK" output
 			(at 116.84 96.52 180)
 			(uuid "46e9c4e7-15cf-4376-98b5-568d56f7a4b9")
 			(effects
@@ -381,7 +363,7 @@
 				(justify left)
 			)
 		)
-		(pin "SPI_SCK" input
+		(pin "SPI_SCK" output
 			(at 147.32 73.66 0)
 			(uuid "98efc222-2577-456b-b4f7-ad8abbac4c59")
 			(effects
@@ -401,7 +383,7 @@
 				(justify left)
 			)
 		)
-		(pin "FLASH_CS" input
+		(pin "FLASH_CS" output
 			(at 147.32 63.5 0)
 			(uuid "c8e6f193-2364-41e3-89a8-5d9ce6e937cc")
 			(effects
@@ -411,7 +393,7 @@
 				(justify right)
 			)
 		)
-		(pin "ADC_MOSI" input
+		(pin "ADC_MOSI" output
 			(at 116.84 91.44 180)
 			(uuid "0283e6dc-9019-4587-b633-376fc6be6cd0")
 			(effects
@@ -419,6 +401,76 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "LCD_DC" output
+			(at 147.32 85.09 0)
+			(uuid "21aa7afd-7b6e-44b5-ac83-66883a22bac6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_RST" output
+			(at 147.32 82.55 0)
+			(uuid "6d665d68-c198-4ad3-942d-fbd4be5864ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_BL" output
+			(at 147.32 80.01 0)
+			(uuid "99083e17-7ab8-4fa6-95c8-8106f190822e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 147.32 53.34 0)
+			(uuid "2508576b-49b7-4647-8914-9ebc2fe22e2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SCL" bidirectional
+			(at 147.32 55.88 0)
+			(uuid "8356a893-dc98-4e4e-84ef-ef7509123de5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RTC_INT" input
+			(at 147.32 58.42 0)
+			(uuid "a5ed9f64-b62f-43d5-9202-3247702ae0d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TH_AIN" input
+			(at 147.32 91.44 0)
+			(uuid "ce61eb86-28b6-451b-9258-c9675a9be9e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -431,7 +483,7 @@
 	)
 	(sheet
 		(at 161.29 49.53)
-		(size 24.13 27.94)
+		(size 24.13 44.45)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -445,7 +497,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "57e02240-550a-4651-be0f-58096764e37c")
-		(property "Sheetname" "Peripherals (page 5)"
+		(property "Sheetname" "Peripherals"
 			(at 161.29 48.8184 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -457,7 +509,7 @@
 			)
 		)
 		(property "Sheetfile" "Display, RTC, thermistor.kicad_sch"
-			(at 161.29 78.0546 0)
+			(at 161.29 94.5646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -468,7 +520,7 @@
 			)
 		)
 		(pin "LCD_RST" input
-			(at 161.29 55.88 180)
+			(at 161.29 82.55 180)
 			(uuid "afb5aadc-3c9e-47af-a619-7a09ca24f9c6")
 			(effects
 				(font
@@ -478,7 +530,7 @@
 			)
 		)
 		(pin "LCD_DC" input
-			(at 161.29 58.42 180)
+			(at 161.29 85.09 180)
 			(uuid "2f9ad9d5-c9a3-45a0-8627-fe785d273390")
 			(effects
 				(font
@@ -488,7 +540,7 @@
 			)
 		)
 		(pin "LCD_CS" input
-			(at 161.29 60.96 180)
+			(at 161.29 87.63 180)
 			(uuid "7da388f0-5543-4ad6-9026-14b624042f18")
 			(effects
 				(font
@@ -508,7 +560,7 @@
 			)
 		)
 		(pin "SPI_MOSI" input
-			(at 161.29 69.85 180)
+			(at 161.29 71.12 180)
 			(uuid "44c34b41-9e8b-40fc-abf5-e36912d775b2")
 			(effects
 				(font
@@ -518,7 +570,7 @@
 			)
 		)
 		(pin "SPI_SCK" input
-			(at 161.29 72.39 180)
+			(at 161.29 73.66 180)
 			(uuid "9cc2e956-0b05-40b4-8315-0dd7c5b36563")
 			(effects
 				(font
@@ -527,9 +579,59 @@
 				(justify left)
 			)
 		)
-		(pin "FLASH_MISO" input
+		(pin "FLASH_MISO" output
 			(at 161.29 66.04 180)
 			(uuid "06039ffe-c307-49aa-a41a-0540d328be05")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_BL" input
+			(at 161.29 80.01 180)
+			(uuid "62ad6c0b-b77d-4a5d-a240-0591b1b6e3c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RTC_INT" output
+			(at 161.29 58.42 180)
+			(uuid "bed372bc-5513-4a14-beae-96c20b828824")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SCL" bidirectional
+			(at 161.29 55.88 180)
+			(uuid "7257c364-97c7-4888-a156-ef4aea2029f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 161.29 53.34 180)
+			(uuid "71436774-8a7b-41fb-8581-3309a4bd5430")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TH_AIN" output
+			(at 161.29 91.44 180)
+			(uuid "afaad061-7c24-4b5c-bc82-61b656da8cfe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -603,7 +705,7 @@
 				(justify right)
 			)
 		)
-		(pin "ADC_SYNC" input
+		(pin "ADC_SYNC" output
 			(at 101.6 104.14 0)
 			(uuid "b0f2197b-99e0-4e94-a1c1-aaeea6a35997")
 			(effects
@@ -613,7 +715,7 @@
 				(justify right)
 			)
 		)
-		(pin "ADC_DRDY" input
+		(pin "ADC_DRDY" output
 			(at 101.6 101.6 0)
 			(uuid "442f86ad-37cc-4478-b97b-113145c0423d")
 			(effects
@@ -623,7 +725,7 @@
 				(justify right)
 			)
 		)
-		(pin "ADC_MISO" input
+		(pin "ADC_MISO" output
 			(at 101.6 93.98 0)
 			(uuid "d28f1366-c5f1-436a-8a87-d367c373138b")
 			(effects

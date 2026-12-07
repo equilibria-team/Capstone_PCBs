@@ -416,7 +416,7 @@
         "uuid": "b74204d0-0ae0-406d-b883-7dada2441dcb"
       }
     ],
-    "used_designators": "J6-7,#PWR54-59,C36-38,U7",
+    "used_designators": "#FLG3-6,R27-30,J6-8,D4,#PWR54-65,C36-39,U7,Y2-3,TP1-3,SW3,S1",
     "variants": []
   },
   "sheets": [
@@ -438,7 +438,7 @@
     ],
     [
       "57e02240-550a-4651-be0f-58096764e37c",
-      "Peripherals (page 5)"
+      "Peripherals"
     ]
   ],
   "text_variables": {},
