@@ -4969,7 +4969,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPS70933DBVR"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 			(at 147.32 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5140,7 +5140,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPS7A2030PDBVR"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 			(at 48.26 119.38 0)
 			(hide yes)
 			(show_name no)
