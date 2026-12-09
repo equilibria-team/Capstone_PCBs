@@ -4,4 +4,5 @@
 	(lib (name "AO3401A") (type "KiCad") (uri "C:/Users/stuti/Downloads/AO3401A (1)/AO3401A.kicad_sym") (options "") (descr ""))
 	(lib (name "MF52A1103F3950") (type "KiCad") (uri "C:/Users/stuti/Downloads/MF52A1103F3950.kicad_sym") (options "") (descr ""))
 	(lib (name "BLM18EG221SN1D") (type "KiCad") (uri "C:/Users/stuti/Downloads/BLM18EG221SN1D/BLM18EG221SN1D.kicad_sym") (options "") (descr ""))
+	(lib (name "NORA-B206-00B") (type "KiCad") (uri "${KIPRJMOD}/libs/NORA-B206-00B.kicad_sym") (options "") (descr ""))
 )

@@ -43,10 +43,10 @@
           "height": 1.27,
           "width": 2.54
         },
-        "silk_line_width": 0.1,
+        "silk_line_width": 0.05,
         "silk_text_italic": false,
-        "silk_text_size_h": 1.0,
-        "silk_text_size_v": 1.0,
+        "silk_text_size_h": 0.5,
+        "silk_text_size_v": 0.5,
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
@@ -665,7 +665,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Value"
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -708,7 +708,7 @@
         "uuid": "b74204d0-0ae0-406d-b883-7dada2441dcb"
       }
     ],
-    "used_designators": "Q1,R30,FL1",
+    "used_designators": "Q1,R30,FL1,U8",
     "variants": []
   },
   "sheets": [
