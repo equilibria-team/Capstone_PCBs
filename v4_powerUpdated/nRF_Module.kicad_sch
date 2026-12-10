@@ -4099,12 +4099,16 @@
 		(uuid "0a3dc9ef-6622-4750-be4a-94a111aee4a7")
 	)
 	(no_connect
-		(at 52.07 88.9)
-		(uuid "370644b5-07c6-45bb-a163-2f37d7f97290")
-	)
-	(no_connect
 		(at 52.07 86.36)
 		(uuid "adf1453a-00b4-4423-9354-129406c767b7")
+	)
+	(no_connect
+		(at 138.43 99.06)
+		(uuid "f4d6e223-6efd-401c-9d07-87aa69918b5b")
+	)
+	(no_connect
+		(at 138.43 73.66)
+		(uuid "f738de6f-65b0-45e2-93ce-1f3410db090e")
 	)
 	(wire
 		(pts
@@ -4288,6 +4292,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 96.52) (xy 128.27 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "469ec0e4-3817-4735-9cb4-20458fa658f0")
+	)
+	(wire
+		(pts
 			(xy 41.91 68.58) (xy 52.07 68.58)
 		)
 		(stroke
@@ -4405,6 +4419,16 @@
 			(type default)
 		)
 		(uuid "6e707b2c-675c-4132-9fce-3ddb662ca877")
+	)
+	(wire
+		(pts
+			(xy 137.16 97.79) (xy 137.16 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f70a304-7cd1-4173-8042-77d4033aba45")
 	)
 	(wire
 		(pts
@@ -4828,7 +4852,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 96.52) (xy 128.27 96.52)
+			(xy 138.43 97.79) (xy 137.16 97.79)
 		)
 		(stroke
 			(width 0)
@@ -4926,16 +4950,6 @@
 		)
 		(uuid "f90e6235-d4ab-49c5-a8ea-ea0854ea390e")
 	)
-	(label "UART_RX"
-		(at 41.91 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0716d0f4-a989-41d9-9734-5090e1706321")
-	)
 	(label "32MHz_input"
 		(at 52.07 81.28 180)
 		(effects
@@ -4955,6 +4969,16 @@
 			(justify right bottom)
 		)
 		(uuid "29b2adb0-23d3-42dc-a731-c9a37c236237")
+	)
+	(label "UART_RX"
+		(at 138.43 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2ac69b20-9dfd-4441-b216-0fc305904f97")
 	)
 	(label "SWDCLK"
 		(at 115.57 144.78 0)
@@ -5105,16 +5129,6 @@
 			(justify left bottom)
 		)
 		(uuid "cb53954c-63de-4d4b-8ab0-e1da805ab22b")
-	)
-	(label "SWO"
-		(at 138.43 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f73c3d2c-5dc8-4cfe-b28b-1b22c2957090")
 	)
 	(label "SWO"
 		(at 115.57 152.4 0)
@@ -5286,17 +5300,6 @@
 		)
 		(uuid "08afea62-6f5a-410c-96a7-3cc62cffd8db")
 	)
-	(hierarchical_label "LCD_BL"
-		(shape output)
-		(at 138.43 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "119e4d7a-b2d8-4add-87ff-16b81df37e79")
-	)
 	(hierarchical_label "RTC_INT"
 		(shape input)
 		(at 41.91 76.2 180)
@@ -5340,17 +5343,6 @@
 			(justify left)
 		)
 		(uuid "6014e8e2-5560-45be-b9af-06f6467f60a3")
-	)
-	(hierarchical_label "CLK_PWM"
-		(shape output)
-		(at 138.43 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "63ca4bd6-1dc4-4e25-8581-fa4217c6e001")
 	)
 	(hierarchical_label "LCD_RST"
 		(shape output)
@@ -5396,6 +5388,17 @@
 		)
 		(uuid "80b4738a-dd67-4c88-889d-d55b640b3a70")
 	)
+	(hierarchical_label "CLK_PWM"
+		(shape output)
+		(at 41.91 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "825603b6-8007-43c6-9435-8511e6473736")
+	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
 		(at 41.91 71.12 180)
@@ -5406,6 +5409,17 @@
 			(justify right)
 		)
 		(uuid "85261caf-7b53-4862-bf26-538aa0211e29")
+	)
+	(hierarchical_label "LCD_BL"
+		(shape output)
+		(at 52.07 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "872c4e12-87f4-4460-8806-9320971843ff")
 	)
 	(hierarchical_label "ADC_SYNC"
 		(shape output)
