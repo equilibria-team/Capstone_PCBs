@@ -1,0 +1,9 @@
+(version 1)
+
+(rule "Analog track spacing"
+  (condition "A.hasNetclass('Analog') && A.Type == 'Track' && B.Type == 'Track' && !B.hasNetclass('Analog') && !B.hasNetclass('Power') && !B.hasNetclass('V_BAT')")
+  (constraint clearance (min 0.4mm)))
+
+(rule "Clock track spacing"
+  (condition "A.hasNetclass('Clock') && A.Type == 'Track' && B.Type == 'Track'")
+  (constraint clearance (min 0.3mm)))
