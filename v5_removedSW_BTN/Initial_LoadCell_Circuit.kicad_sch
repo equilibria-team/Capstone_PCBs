@@ -61,7 +61,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 101.6) (xy 116.84 101.6)
+			(xy 100.33 101.6) (xy 116.84 101.6)
 		)
 		(stroke
 			(width 0)
@@ -101,17 +101,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 99.06) (xy 101.6 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e388a27-4829-4d20-a87d-e399f59fbea7")
-	)
-	(wire
-		(pts
-			(xy 101.6 104.14) (xy 116.84 104.14)
+			(xy 100.33 104.14) (xy 116.84 104.14)
 		)
 		(stroke
 			(width 0)
@@ -121,7 +111,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 96.52) (xy 116.84 96.52)
+			(xy 100.33 96.52) (xy 116.84 96.52)
 		)
 		(stroke
 			(width 0)
@@ -161,7 +151,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 91.44) (xy 116.84 91.44)
+			(xy 100.33 91.44) (xy 116.84 91.44)
 		)
 		(stroke
 			(width 0)
@@ -171,7 +161,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 99.06) (xy 116.84 99.06)
+			(xy 100.33 99.06) (xy 116.84 99.06)
 		)
 		(stroke
 			(width 0)
@@ -191,7 +181,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 93.98) (xy 116.84 93.98)
+			(xy 100.33 93.98) (xy 116.84 93.98)
 		)
 		(stroke
 			(width 0)
@@ -251,7 +241,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 106.68) (xy 101.6 106.68)
+			(xy 116.84 106.68) (xy 100.33 106.68)
 		)
 		(stroke
 			(width 0)
@@ -268,6 +258,122 @@
 			(type default)
 		)
 		(uuid "f6d06c7a-4b3f-48a1-9bf7-2a732c03fbed")
+	)
+	(sheet
+		(at 77.47 86.36)
+		(size 22.86 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "165cb33b-1e36-436f-b58a-511487dbd741")
+		(property "Sheetname" "Load Cells & Input Filters"
+			(at 77.47 85.6484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Load Cells.kicad_sch"
+			(at 77.47 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ADC_CS" input
+			(at 100.33 99.06 0)
+			(uuid "16e356c1-6e94-4a33-9ede-c637ff034db6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC_SCLK" input
+			(at 100.33 96.52 0)
+			(uuid "76ecd65c-5dbf-47c1-a7a8-32ddaeb801c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC_SYNC" output
+			(at 100.33 104.14 0)
+			(uuid "757bfcee-1faa-4824-b29e-3571a9b20a66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC_DRDY" output
+			(at 100.33 101.6 0)
+			(uuid "e5cc0eba-a91e-4d6c-b302-5dbbed150d91")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC_MISO" output
+			(at 100.33 93.98 0)
+			(uuid "3a0f3ad9-80b0-45c2-8661-87f46e1cabe9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC_MOSI" input
+			(at 100.33 91.44 0)
+			(uuid "d039b3e8-48fb-46b9-9042-de94a7626a19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CLK_PWM" input
+			(at 100.33 106.68 0)
+			(uuid "10410bb3-ff27-411f-b56d-e19a5435990f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Initial_LoadCell_Circuit"
+				(path "/b74204d0-0ae0-406d-b883-7dada2441dcb"
+					(page "3")
+				)
+			)
+		)
 	)
 	(sheet
 		(at 161.29 49.53)
@@ -431,122 +537,6 @@
 			(project "Initial_LoadCell_Circuit"
 				(path "/b74204d0-0ae0-406d-b883-7dada2441dcb"
 					(page "5")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 78.74 86.36)
-		(size 22.86 27.94)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "a4791ea0-81ba-47cf-a9ce-a34083d8d57d")
-		(property "Sheetname" "Load Cells & Input Filters"
-			(at 78.74 85.6484 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Load Cells.kicad_sch"
-			(at 78.74 114.8846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "ADC_CS" input
-			(at 101.6 99.06 0)
-			(uuid "728fd34c-cc7b-48c7-aaae-bdbd9e9a6b93")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ADC_SCLK" input
-			(at 101.6 96.52 0)
-			(uuid "ebb5ee2b-4a36-464b-be1f-6ab790afb01f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ADC_SYNC" output
-			(at 101.6 104.14 0)
-			(uuid "b0f2197b-99e0-4e94-a1c1-aaeea6a35997")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ADC_DRDY" output
-			(at 101.6 101.6 0)
-			(uuid "442f86ad-37cc-4478-b97b-113145c0423d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ADC_MISO" output
-			(at 101.6 93.98 0)
-			(uuid "d28f1366-c5f1-436a-8a87-d367c373138b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ADC_MOSI" input
-			(at 101.6 91.44 0)
-			(uuid "2a508a0d-4e3c-4d15-a331-afa74e2f8be4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "CLK_PWM" input
-			(at 101.6 106.68 0)
-			(uuid "76e2f97e-6dfd-4d17-9242-5ee5b0d8dd59")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "Initial_LoadCell_Circuit"
-				(path "/b74204d0-0ae0-406d-b883-7dada2441dcb"
-					(page "3")
 				)
 			)
 		)

@@ -41,7 +41,7 @@
         "pads": {
           "drill": 0.0,
           "height": 0.95,
-          "width": 0.9
+          "width": 0.8
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -480,13 +480,13 @@
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
       "missing_unit": "warning",
-      "multiple_net_names": "warning",
+      "multiple_net_names": "error",
       "net_not_bus_member": "warning",
       "no_connect_connected": "warning",
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -871,7 +871,7 @@
         "uuid": "b74204d0-0ae0-406d-b883-7dada2441dcb"
       }
     ],
-    "used_designators": "U1,#FLG2-3,#FLG6-7,R1-3,#PWR71,#PWR74,#PWR82,C45-46",
+    "used_designators": "U1,U4,J2-5,J7,#FLG2-4,#FLG6-7,R1-3,R8-19,#PWR19,#PWR21-40,#PWR71,#PWR74,#PWR82,C9-30,C45-46,Y1",
     "variants": []
   },
   "sheets": [
@@ -884,7 +884,7 @@
       "Power"
     ],
     [
-      "a4791ea0-81ba-47cf-a9ce-a34083d8d57d",
+      "165cb33b-1e36-436f-b58a-511487dbd741",
       "Load Cells & Input Filters"
     ],
     [
