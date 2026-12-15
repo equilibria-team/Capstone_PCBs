@@ -1332,6 +1332,20 @@
 		)
 		(uuid "69ebf317-0bdd-4492-a839-f27d8e9f39c2")
 	)
+	(text "May need to switch to Buck-boost = more research needed"
+		(exclude_from_sim no)
+		(at 115.57 24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 255 68 89 1)
+			)
+			(justify left)
+		)
+		(uuid "e75d8967-e530-400d-9389-5d619d450869")
+	)
 	(text_box "Battery Input\n"
 		(exclude_from_sim no)
 		(at 29.21 26.67 0)

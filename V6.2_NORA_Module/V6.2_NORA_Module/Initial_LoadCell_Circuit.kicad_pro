@@ -704,7 +704,7 @@
     "top_level_sheets": [
       {
         "filename": "Initial_LoadCell_Circuit.kicad_sch",
-        "name": "Initial_LoadCell_Circuit",
+        "name": "Top_Level",
         "uuid": "b74204d0-0ae0-406d-b883-7dada2441dcb"
       }
     ],
@@ -714,7 +714,7 @@
   "sheets": [
     [
       "b74204d0-0ae0-406d-b883-7dada2441dcb",
-      "Initial_LoadCell_Circuit"
+      "Top_Level"
     ],
     [
       "f053a41c-3553-45b9-9d68-717a4d23bfa2",
